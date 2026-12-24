@@ -1,6 +1,5 @@
 
-const LocalServer = Capacitor.registerPlugin("LocalServer");
-
+const LocalServer = Capacitor.Plugins.LocalServer;
 let socket = null;
 let isHost = false;
 
